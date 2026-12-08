@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This is a 4-bit Arithmetic Logic Unit (ALU) that performs addition, subtraction, multiplication, 2-bit division, and logic operations (AND, OR, NAND, NOR).
 
 ## How to test
 
-Explain how to use your project
+Set the 4-bit inputs A and B on `ui_in`, choose the operation using `uio_in[2:0]`, and check the result on `uo_out` and the status flags on `uio_out[5:3]`.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None.
